@@ -3,17 +3,21 @@
     <channel>
         <title>SnackTray</title>
         <item>
-            <title>1.4.1</title>
-            <pubDate>Wed, 11 Nov 2026 16:03:10 -0800</pubDate>
-            <sparkle:version>17</sparkle:version>
-            <sparkle:shortVersionString>1.4.1</sparkle:shortVersionString>
+            <title>1.5.0</title>
+            <pubDate>Sat, 19 Dec 2026 19:14:11 -0800</pubDate>
+            <sparkle:version>18</sparkle:version>
+            <sparkle:shortVersionString>1.5.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>SnackTray 1.4.1</h2>
+            <description><![CDATA[<h2>SnackTray 1.5.0</h2>
 <ul>
-  <li>Press Esc while dragging a window to hide the zones. The window keeps following your cursor and stays wherever you let go, without snapping. This works with right-click drag too, where Esc used to send the window back to where it started.</li>
+  <li>Settings has a Restore Defaults button at the bottom of the Behavior and Shortcuts tabs. Behavior goes back to how SnackTray first shipped and turns off the experimental features, leaving Launch at Login as you set it. Shortcuts puts the global shortcuts back on their original keys and removes the ones you assigned to presets and custom layouts. Both ask before changing anything.</li>
+  <li>Right-click drag now moves windows the same way macOS does when you drag a title bar. Windows in apps that answer slowly, such as Minecraft, no longer lag behind the pointer, and a window dragged across the edge between two displays of different sizes no longer flickers between them.</li>
+  <li>Right-click drag also gives a snapped window its size back when you pull it out of its zone, as dragging with the modifier key already did. The window comes to the front when the drag starts. In apps with tabs in the title bar, start the drag on empty space, since starting on a tab can move the tab instead.</li>
+  <li>When a window gets its size back, it now shrinks around the pointer and keeps following it. Before, the pointer could end up off the window, past its edge.</li>
+  <li>A window moved from one zone to another and then dragged out now returns to the size it had before you first snapped it, not the size of the first zone.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/KrookedLilly/snacktray-releases/releases/download/v1.4.1/SnackTray-1.4.1.dmg" length="3621863" type="application/octet-stream" sparkle:edSignature="imjoEsRCpK4jMnkbqXzm7D1pmRZG40PB940bNMWBMZx2HkLimwomXxp2mLSVV27jYXG+5pX8+ZswUs3e8MdkCg=="/>
+            <enclosure url="https://github.com/KrookedLilly/snacktray-releases/releases/download/v1.5.0/SnackTray-1.5.0.dmg" length="3644972" type="application/octet-stream" sparkle:edSignature="y6BuYf6yFd3bfz9d/4US69mMGMc/F6KNAlS3TDPbkAo7VVqyNrBtpmY4nIQGdrnjxXbLYLvdrcbBkCkbAMeKBg=="/>
         </item>
     </channel>
 </rss>
